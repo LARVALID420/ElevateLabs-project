@@ -1,0 +1,4 @@
+pymupdf>=1.23.0
+pyttsx3>=2.90
+gtts>=2.3.2
+pydub>=0.25.1
